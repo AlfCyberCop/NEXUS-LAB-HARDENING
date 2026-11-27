@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310">
+<rect width="760" height="310" rx="12" fill="#101927"/>
+<text x="25" y="32" fill="#f8fafc" font-family="Arial" font-size="20" font-weight="bold">Recorded Lynis audit progression</text>
+<path d="M50 240.0 H715" stroke="#334155"/><text x="12" y="244.0" fill="#a5b4c5" font-size="11" font-family="Arial">50</text>
+<path d="M50 204.0 H715" stroke="#334155"/><text x="12" y="208.0" fill="#a5b4c5" font-size="11" font-family="Arial">60</text>
+<path d="M50 168.0 H715" stroke="#334155"/><text x="12" y="172.0" fill="#a5b4c5" font-size="11" font-family="Arial">70</text>
+<path d="M50 132.0 H715" stroke="#334155"/><text x="12" y="136.0" fill="#a5b4c5" font-size="11" font-family="Arial">80</text>
+<path d="M50 96.0 H715" stroke="#334155"/><text x="12" y="100.0" fill="#a5b4c5" font-size="11" font-family="Arial">90</text>
+<path d="M50 60.0 H715" stroke="#334155"/><text x="12" y="64.0" fill="#a5b4c5" font-size="11" font-family="Arial">100</text>
+<polyline fill="none" stroke="#60a5fa" stroke-width="3" points="65,207.6 190,99.6 315,96.0"/>
+<circle cx="65" cy="207.6" r="5" fill="#60a5fa"/><text x="65" y="195.6" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">59</text>
+<circle cx="190" cy="99.6" r="5" fill="#60a5fa"/><text x="190" y="87.6" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">89</text>
+<circle cx="315" cy="96.0" r="5" fill="#60a5fa"/><text x="315" y="84.0" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">90</text>
+<polyline fill="none" stroke="#a78bfa" stroke-width="3" points="440,81.6 565,78.0 690,70.79999999999998"/>
+<circle cx="440" cy="81.6" r="5" fill="#a78bfa"/><text x="440" y="69.6" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">94</text>
+<circle cx="565" cy="78.0" r="5" fill="#a78bfa"/><text x="565" y="66.0" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">95</text>
+<circle cx="690" cy="70.79999999999998" r="5" fill="#a78bfa"/><text x="690" y="58.79999999999998" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="14">97</text>
+<path d="M377 48 V244" stroke="#94a3b8" stroke-dasharray="4 5"/><text x="220" y="268" text-anchor="middle" fill="#60a5fa" font-family="Arial" font-size="13">Lynis 3.0.7</text><text x="560" y="268" text-anchor="middle" fill="#a78bfa" font-family="Arial" font-size="13">Lynis 3.1.7</text><text x="380" y="292" text-anchor="middle" fill="#cbd5e1" font-family="Arial" font-size="11">Version and plugin change — not a like-for-like comparison</text></svg>
