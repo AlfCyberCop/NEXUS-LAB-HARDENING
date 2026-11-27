@@ -1,0 +1,16 @@
+Source: Pasted text(20261127-042252).txt
+Sanitized summary and selected kernel message; device addresses, topology,
+bus/port identifiers and hardware drivers omitted. This is not a raw log.
+
+Transcribed observations:
+- Seven USB root hubs enumerated.
+- Root hubs remained authorized (authorized=1).
+- Automatic authorization was disabled (authorized_default=0).
+- Repeated over-current messages were present.
+
+Selected message with explicit redactions:
+Nov 26 11:47:09 [host] kernel: usb [device-port-redacted]: over-current condition
+kernel.modules_disabled = 0
+
+The owner reported non-working physical ports. No physical USB insertion or
+blocking test was performed; the hardware root cause was not established.

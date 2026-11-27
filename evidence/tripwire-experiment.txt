@@ -1,0 +1,12 @@
+Source: Pasted text(20261126-145305).txt, retrieved selected excerpt.
+
+Total objects scanned:  2548
+Total violations found:  2
+Added:
+"/etc/nexus-tripwire-test.txt"
+Modified:
+"/etc"
+No Errors
+Exit code: 5
+
+Interpretation: deliberate file creation and parent directory metadata change were detected. Removing the file does not automatically restore the directory metadata baseline.

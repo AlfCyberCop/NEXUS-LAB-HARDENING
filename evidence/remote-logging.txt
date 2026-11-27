@@ -1,0 +1,14 @@
+Source: Pasted text(20261126-181103).txt, selected excerpt; hostname redacted.
+
+=== NEXUS-RSYSLOG-BEFORE-20261126180823 ===
+2026-11-26T18:08:24+00:00 [host] NEXUS-HARDENING: NEXUS-RSYSLOG-BEFORE-20261126180823
+RECECAO REMOTA CONFIRMADA
+=== NEXUS-RSYSLOG-AFTER-20261126180823 ===
+2026-11-26T18:08:30+00:00 [host] NEXUS-HARDENING: NEXUS-RSYSLOG-AFTER-20261126180823
+RECECAO REMOTA CONFIRMADA
+
+Source: Pasted text(20261126-180914).txt, selected excerpt.
+-> Overall exposure level for rsyslog.service: 9.6 UNSAFE :-{
+-> Overall exposure level for rsyslog.service: 6.3 MEDIUM :-|
+
+Collector reception is confirmed for these markers, not for every event type.

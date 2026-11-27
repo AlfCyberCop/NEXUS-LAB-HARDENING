@@ -1,0 +1,41 @@
+Source: Pasted text(20261127-014841).txt
+Sanitized selected output; omissions are intentional. Private paths, management port and non-test addresses are redacted; application and jail names use consistent generic aliases.
+
+OK: nginx
+OK: postgresql@18-main
+OK: application-1
+OK: application-2
+OK: application-3
+OK: application-4
+OK: application-5
+OK: rsyslog
+OK: wazuh-agent
+OK: ssh
+OK: fail2ban
+kernel.sysrq = 0
+kernel.sysrq = 0
+kernel.modules_disabled = 0
+kernel.perf_event_paranoid = 4
+kernel.unprivileged_bpf_disabled = 2
+net.ipv4.conf.all.rp_filter = 2
+OK: nginx
+OK: postgresql@18-main
+OK: application-1
+OK: application-2
+OK: application-3
+OK: application-4
+OK: application-5
+OK: rsyslog
+OK: wazuh-agent
+OK: ssh
+OK: fail2ban
+failed.txt: OK
+firewall-filter.txt: OK
+firewall-security.txt: OK
+kernel-after.txt: OK
+pg-errors-after.txt: OK
+pg-errors-before.txt: OK
+sysrq-before.txt: OK
+usb-authorization.txt: OK
+usbguard.txt: OK
+ NEXUS HARDENER - PHASE 06 CONCLUIDA

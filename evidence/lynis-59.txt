@@ -1,0 +1,7 @@
+Source: Pasted text(20261125-154554).txt, retrieved baseline excerpt.
+Selected original output:
+
+Hardening index : 59 [###########         ]
+Tests performed : 268
+Plugins enabled : 1
+Lynis 3.0.7

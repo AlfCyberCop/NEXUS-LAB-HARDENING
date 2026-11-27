@@ -1,0 +1,66 @@
+Source: Pasted text(20261127-030138).txt
+Sanitized selected output; omissions are intentional. Private paths, management port and non-test addresses are redacted; application and jail names use consistent generic aliases.
+
+FAIL2BAN READY: 2s (tentativa)
+Server replied: pong
+===== TESTES REAIS DE FIREWALL =====
+===== application-auth : 192.0.2.201 =====
+-A ufw-user-input -s 192.0.2.201/32 -p tcp -m tcp --dport 443 -j REJECT --reject-with tcp-reset
+BAN REAL: OK
+UNBAN REAL: OK
+===== nginx-botsearch : 192.0.2.202 =====
+-A f2b-nginx-botsearch -s 192.0.2.202/32 -j REJECT --reject-with icmp-port-unreachable
+BAN REAL: OK
+UNBAN REAL: OK
+===== nginx-http-auth : 192.0.2.203 =====
+-A f2b-nginx-http-auth -s 192.0.2.203/32 -j REJECT --reject-with icmp-port-unreachable
+BAN REAL: OK
+UNBAN REAL: OK
+===== recidive : 192.0.2.204 =====
+-A ufw-user-input -s 192.0.2.204/32 -j REJECT --reject-with icmp-port-unreachable
+BAN REAL: OK
+UNBAN REAL: OK
+===== sshd : 192.0.2.205 =====
+-A ufw-user-input -s 192.0.2.205/32 -p tcp -m tcp --dport [management-port-redacted] -j REJECT --reject-with tcp-reset
+BAN REAL: OK
+UNBAN REAL: OK
+===== VALIDAR SERVICOS =====
+OK: nginx
+OK: postgresql@18-main
+OK: ssh
+OK: fail2ban
+OK: rsyslog
+OK: wazuh-agent
+OK: usbguard
+OK: tailscaled
+OK: application-1
+OK: application-2
+OK: application-3
+OK: application-4
+OK: application-5
+===== EXPOSICAO ANTES E DEPOIS =====
+[private-evidence-dir]/security-before.txt:-> Overall exposure level for fail2ban.service: 9.6 UNSAFE :-{
+[private-evidence-dir]/security-after.txt:-> Overall exposure level for fail2ban.service: 8.7 EXPOSED :-(
+===== INTEGRIDADE =====
+actions.txt: OK
+failed.txt: OK
+firewall-after.txt: OK
+firewall-before.txt: OK
+functional-tests.txt: OK
+application-auth-ban.txt: OK
+application-auth-unban.txt: OK
+nginx-botsearch-ban.txt: OK
+nginx-botsearch-unban.txt: OK
+nginx-http-auth-ban.txt: OK
+nginx-http-auth-unban.txt: OK
+recidive-ban.txt: OK
+recidive-unban.txt: OK
+security-after.txt: OK
+security-before.txt: OK
+sshd-ban.txt: OK
+sshd-unban.txt: OK
+status-after.txt: OK
+status-before.txt: OK
+unit-before.txt: OK
+hardening.conf: OK
+ NEXUS HARDENER - PHASE 08H CONCLUIDA

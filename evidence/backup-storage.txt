@@ -1,0 +1,14 @@
+Source: user-provided terminal transcripts in hardening session, 27 Nov 2026.
+Sanitized selected output (non-contiguous); logical volume names replaced by role aliases:
+
+PostgreSQL dump: OK
+BACKUP CHECKPOINT CONCLUIDO
+BACKUP EXTERNO VALIDADO: OK
+RECUPERACAO FSTAB: OK
+
+Logical volume "[temporary-volume]" created.
+Logical volume "[home-volume]" created.
+Logical volume "[variable-data-volume]" created.
+0 parse errors, 0 errors, 1 warning
+
+Summary: 715 MiB checkpoint, 21 internal checksums, external SHA-256 match. Three volumes created (4, 10, 24 GiB), original fstab preserved. No final migration, complete restoration or post-change boot validation established by these outputs.

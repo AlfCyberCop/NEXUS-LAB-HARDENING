@@ -1,0 +1,11 @@
+Source: Pasted text(20261126-233545).txt
+Selected original output; omissions are intentional; private paths and non-test addresses redacted.
+
+[ Lynis 3.0.7 ]
+  Great, no warnings
+  Suggestions (24):
+  Hardening index : 89 [#################   ]
+  Tests performed : 270
+  Plugins enabled : 1
+hardening_index=89
+2026-11-26 23:31:49 Hardening: assigned maximum number of hardening points for this item (3). Currently having 328 points (out of 365)

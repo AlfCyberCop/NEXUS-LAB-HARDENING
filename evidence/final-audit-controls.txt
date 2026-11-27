@@ -1,0 +1,35 @@
+Source: Pasted text(20261127-031330).txt
+Selected original output; omissions are intentional; private paths and non-test addresses redacted.
+
+    - Checking for password protection                        [ OK ]
+  - User password aging (minimum)                             [ CONFIGURED ]
+  - User password aging (maximum)                             [ DISABLED ]
+    - Checking /home mount point                              [ SUGGESTION ]
+    - Checking /tmp mount point                               [ SUGGESTION ]
+    - Checking /var mount point                               [ SUGGESTION ]
+  - Mount options of /boot                                    [ HARDENED ]
+  - Mount options of /dev                                     [ HARDENED ]
+  - Mount options of /dev/shm                                 [ HARDENED ]
+  - Mount options of /run                                     [ HARDENED ]
+  - Checking USB devices authorization                        [ ENABLED ]
+  - Checking USBGuard                                         [ FOUND ]
+      - Rule for controllers connected before daemon starts   [ apply-policy ]
+      - Rule for devices connected before daemon starts       [ apply-policy ]
+      - Rule for devices inserted after daemon starts         [ apply-policy ]
+      - Rule for devices not in RuleFile                      [ block ]
+      - Controllers & Devices allow                           [ 9 ]
+      - Controllers & Devices block                           [ 0 ]
+      - Controllers & Devices reject                          [ 0 ]
+  - Checking remote logging                                   [ ENABLED ]
+  - Checking presence integrity tool                          [ FOUND ]
+    - Checking Fail2ban jails                                 [ ENABLED ]
+  - Checking presence of Wazuh (agent)                        [ FOUND ]
+    - kernel.modules_disabled (exp: 1)                        [ DIFFERENT ]
+    - kernel.perf_event_paranoid (exp: 2 3 4)                 [ OK ]
+    - kernel.sysrq (exp: 0)                                   [ OK ]
+    - kernel.unprivileged_bpf_disabled (exp: 1)               [ OK ]
+    - net.ipv4.conf.all.rp_filter (exp: 1)                    [ OK ]
+    - Installed compiler(s)                                   [ FOUND ]
+  Great, no warnings
+OK: configuration test is successful
+0 loaded units listed.

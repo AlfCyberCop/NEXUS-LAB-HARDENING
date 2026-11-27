@@ -1,0 +1,12 @@
+Source: Pasted text(20261127-020224).txt
+Selected original output; omissions are intentional; private paths and non-test addresses redacted.
+
+Autenticacao administrativa: OK
+Entrada principal sem password: OK
+Entradas alternativas protegidas: OK
+Recovery protegido: OK
+Kernel e initrd inalterados: OK
+Numero de entradas preservado: 6
+600 root:root /boot/grub/grub.cfg
+ NEXUS GRUB HARDENING CONCLUIDO
+REBOOT: NAO EXECUTADO
