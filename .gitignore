@@ -1,0 +1,32 @@
+# Private materials — never publish
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.log
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.sql
+*.sql.gz
+*.bak
+*.pcap
+*.pcapng
+*.twd
+*.twr
+*.asc
+*.gpg
+id_rsa*
+id_ed25519*
+**/private/
+**/raw/
+**/backups/
+**/secrets/
+__pycache__/
+.venv/
+tmp/
+# Use an explicit reviewed allowlist when staging files; this is not a secret scanner.

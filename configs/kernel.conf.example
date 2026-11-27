@@ -1,0 +1,8 @@
+# Selected values explicitly recorded in phase06-validation.txt.
+# The final audit reports expected-value checks, not a complete value dump.
+# Not a complete or portable profile.
+kernel.sysrq = 0
+kernel.perf_event_paranoid = 4
+kernel.unprivileged_bpf_disabled = 2
+net.ipv4.conf.all.rp_filter = 2
+# Dynamic module loading was retained; do not lock it blindly.

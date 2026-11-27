@@ -1,0 +1,8 @@
+# Recorded phase 08H settings; reference only.
+[Service]
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=true
+LockPersonality=yes
+RestrictRealtime=yes

@@ -1,0 +1,3 @@
+# New-account defaults; max age changed after the 97 audit.
+PASS_MIN_DAYS   1
+PASS_MAX_DAYS   365
